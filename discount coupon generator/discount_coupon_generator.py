@@ -10,7 +10,7 @@ def generate_custom_random():
     
     # 난수 범위 설정
     min_val = 10_000_000
-    max_val = 99_999_999
+    max_val = 90_000_000
     
     # 난수 선택
     random_number = random.randint(min_val, max_val)
